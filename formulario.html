@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avaliação do Aluno</title>
+</head>
+<body>
+    <h1>Avaliação de Notas</h1>
+    <form action="resultado.php" method="POST">
+        <p>
+            <label for="nome">Nome do Aluno:</label><br>
+            <input type="text" id="nome" name="nome" required>
+        </p>
+        <p>
+            <label for="matricula">Matrícula:</label><br>
+            <input type="text" id="matricula" name="matricula" required>
+        </p>
+        <p>
+            <label for="nota1">Nota 1:</label><br>
+            <input type="number" id="nota1" name="nota1" step="0.1" min="0" max="10" required>
+        </p>
+        <p>
+            <label for="nota2">Nota 2:</label><br>
+            <input type="number" id="nota2" name="nota2" step="0.1" min="0" max="10" required>
+        </p>
+        <p>
+            <button type="submit">Calcular Média</button>
+        </p>
+    </form>
+</body>
+</html>
